@@ -1,3 +1,4 @@
 fastapi
 qrcode
 uvicorn
+Pillow
